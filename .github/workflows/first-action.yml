@@ -1,0 +1,11 @@
+# First need to add workflow's name
+name: First Workflow
+on: workflow_dispatch # Defines when the workflow runs
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print greeting
+        run: echo "Hello World!"
+      - name: Print goodbye
+        run: echo "Done - bye!"
